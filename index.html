@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Lavashia Crump | Newegg Redesign</title>
+  <meta name="description" content="Lavashia Crump’s UX design and front-end portfolio. Follow a laptop shopping experience from the first critique of Newegg through usability testing and the final redesign.">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="./" aria-label="Lavashia Crump, portfolio home">
+        <img src="assets/mark.svg" width="34" height="34" alt="">
+        <span>Lavashia Crump</span>
+      </a>
+      <nav aria-label="Main" class="main-links">
+        <a class="nav-link" href="./" aria-current="page">Work</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="contact-link" href="#contact"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7 5.5q1.5 1 3 0l7-5.5"/></svg>Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="feature" aria-labelledby="project-title">
+      <div class="feature-copy">
+        <p class="kicker">Featured case study</p>
+        <h1 id="project-title">Newegg<br>Redesign<span class="accent">.</span></h1>
+        <p class="lede">Helping shoppers find a laptop, compare specs, and spot sponsored listings at a glance.</p>
+        <div class="actions">
+          <a class="button" href="#case-study">Read case study</a>
+          <a class="text-link" href="https://schincho-sudo.github.io/uncc-project-assignment-10/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>View live site<span class="sr"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+      <figure class="stage" aria-label="The redesigned Newegg homepage">
+        <div class="device">
+          <img class="device-base" src="assets/images/studio.webp" alt="" width="1536" height="1024" fetchpriority="high">
+          <img class="device-screen" src="assets/images/homepage.webp" width="1816" height="1395" alt="Redesigned Newegg homepage on a laptop, with category shortcuts, a search bar and three featured products." fetchpriority="high">
+        </div>
+      </figure>
+    </section>
+    <dl class="facts" aria-label="Project details">
+      <div><dt>My role</dt><dd>UX design &amp; front&#8209;end development</dd></div>
+      <div><dt>Team</dt><dd>4 students</dd></div>
+      <div><dt>Timeline</dt><dd>Aug – Nov 2026</dd></div>
+      <div><dt>Tools</dt><dd>Figma, HTML, CSS, JavaScript</dd></div>
+    </dl>
+    <article id="case-study" class="case-study" aria-label="Newegg redesign case study">
+      <aside class="contents">
+        <nav aria-label="Case study sections">
+          <p class="small-label">In this case study</p>
+          <div class="toc">
+            <a href="#problem" aria-current="location">The problem</a>
+            <a href="#process">Design process</a>
+            <a href="#testing">Usability testing</a>
+            <a href="#development">Development</a>
+            <a href="#outcome">Final design</a>
+          </div>
+        </nav>
+      </aside>
+      <div class="story">
+        <section id="problem">
+          <p class="eyebrow">The problem</p>
+          <h2>Which laptop am I looking at?</h2>
+          <p>Imagine comparing two gaming laptops with almost identical names. On Newegg, the part of the title that told them apart could get cut off. To check the difference, you had to open each listing and remember the specs as you went.</p>
+          <p>In my review, I also noticed how easily an ad could blend into the results. A small gray label under the image was the only clue. For someone new to Newegg, even reaching this page meant sorting through a crowded header and layers of menus.</p>
+          <figure class="full-image">
+            <a class="inspect" data-view href="assets/images/original-listings.webp" aria-label="Enlarge image. Original Newegg laptop listings with truncated titles and small gray Sponsored labels below two images."><img src="assets/images/original-listings.webp" alt="Original Newegg laptop listings with truncated titles and small gray Sponsored labels below two images." width="1999" height="787" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+            <figcaption>Original Newegg results. The second laptop is a paid placement. Its label competes with ratings, brand logos, and sale prices.</figcaption>
+          </figure>
+          <p>Our four-person team redesigned the path from finding a laptop to adding it to the cart. I worked on the critique, paper sketches, and usability testing, then helped build the product page and the JavaScript behind the shopping experience.</p>
+        </section>
+
+        <section id="process">
+          <p class="eyebrow">Design process</p>
+          <h2>Make the differences easier to scan.</h2>
+          <p>We sketched the shopping flow on paper and asked people to walk through it. Some missed the ad label. Others thought empty product boxes meant the page had broken. In Figma, we paired the boxes with a loading message so people knew results were on the way.</p>
+          <div class="switcher" data-switch>
+            <div class="switch-controls" role="group" aria-label="Choose a design sequence" hidden>
+              <button type="button" aria-controls="search-designs" aria-pressed="true">Search results</button>
+              <button type="button" aria-controls="product-designs" aria-pressed="false">Product page</button>
+            </div>
+            <div class="evolution" id="search-designs">
+              <figure>
+                <a class="inspect" data-view href="assets/images/sketch-search.webp" aria-label="Enlarge image. Pencil sketch of Newegg search results with a filter column and a Sponsored label near the price."><img src="assets/images/sketch-search.webp" alt="Pencil sketch of Newegg search results with a filter column and a Sponsored label near the price." width="1171" height="1123" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+                <figcaption><strong>Paper sketch</strong>The ad label sat under the price, where shoppers could pass right over it.</figcaption>
+              </figure>
+              <figure>
+                <a class="inspect" data-view href="assets/images/wireframe-search.webp" aria-label="Enlarge image. Grayscale results page with Sponsored above the laptop and a panel for comparing two products."><img src="assets/images/wireframe-search.webp" alt="Grayscale results page with Sponsored above the laptop and a panel for comparing two products." width="1135" height="1182" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+                <figcaption><strong>Wireframe</strong>We moved the label above the image and showed how many products were selected.</figcaption>
+              </figure>
+              <figure>
+                <a class="inspect" data-view href="assets/images/prototype-search.webp" aria-label="Enlarge image. Figma search screen with a blue Sponsored badge, orange product buttons and a comparison tray."><img src="assets/images/prototype-search.webp" alt="Figma search screen with a blue Sponsored badge, orange product buttons and a comparison tray." width="861" height="925" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+                <figcaption><strong>Figma prototype</strong>A blue badge identified ads. Orange marked the actions shoppers could take.</figcaption>
+              </figure>
+            </div>
+            <div class="evolution" id="product-designs">
+              <figure>
+                <a class="inspect" data-view href="assets/images/sketch-product.webp" aria-label="Enlarge image. Hand-drawn product page with a large laptop image and a table for technical details."><img src="assets/images/sketch-product.webp" alt="Hand-drawn product page with a large laptop image and a table for technical details." width="1375" height="1147" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+                <figcaption><strong>Paper sketch</strong>We kept the product photo, price, and purchase controls together.</figcaption>
+              </figure>
+              <figure>
+                <a class="inspect" data-view href="assets/images/wireframe-product.webp" aria-label="Enlarge image. Product wireframe with a short use summary and tabs for different levels of detail."><img src="assets/images/wireframe-product.webp" alt="Product wireframe with a short use summary and tabs for different levels of detail." width="1138" height="1066" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+                <figcaption><strong>Wireframe</strong>A short “Good for” summary gave shoppers a starting point before reading specs.</figcaption>
+              </figure>
+              <figure>
+                <a class="inspect" data-view href="assets/images/product-desktop.webp" aria-label="Enlarge image. MSI laptop prototype with key specifications in everyday language and a green cart update."><img src="assets/images/product-desktop.webp" alt="MSI laptop prototype with key specifications in everyday language and a green cart update." width="814" height="796" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+                <figcaption><strong>Figma prototype</strong>We explained what each component does and confirmed when the cart changed.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <p>On the product page, we separated a plain-language “Good for” summary from the technical details. Someone buying a laptop for school could start with what it could do. An experienced shopper could go straight to the processor and graphics specs.</p>
+        </section>
+
+        <section id="testing">
+          <p class="eyebrow">Usability testing</p>
+          <h2>A pause was worth investigating.</h2>
+          <p>During a think-aloud wireframe test, I watched one shopper narrow the list to laptops, consider price and graphics, and then stop at the comparison step.</p>
+          <blockquote>
+            <p>“Am I able to compare both at the same time?”</p>
+            <cite>Participant 3, wireframe test</cite>
+          </blockquote>
+          <p>They found <strong>Compare Now</strong> and later said two products were enough. My follow-up questions revealed that the wording of the task had caused some of the confusion. We kept the two-item limit and made the selected products and next action visible together.</p>
+          <h3>What four prototype sessions revealed</h3>
+          <p>We asked four shoppers to find and add a gaming laptop, locate mobile support, try dark mode, and distinguish paid listings from regular results.</p>
+          <div class="findings">
+            <div>
+              <h4>Paid placements</h4>
+              <p>Two shoppers initially missed the Sponsored label. Another wondered if “Featured” meant paid. We kept the word “Sponsored” in a contrasting badge at the top of each paid listing.</p>
+            </div>
+            <div>
+              <h4>Opening a product</h4>
+              <p>Two shoppers hesitated before finding <strong>View Product</strong>. We gave that action a consistent orange button and a predictable position beside the comparison option.</p>
+            </div>
+            <div>
+              <h4>Mobile support</h4>
+              <p>One shopper looked at the bottom of the page first. Others paused at the menu. We kept a labeled Support link in navigation, but its placement on phones still needs another test.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="development">
+          <p class="eyebrow">Development</p>
+          <h2>Make every action easy to follow.</h2>
+          <p>I worked on search suggestions, loading feedback, and support form validation in JavaScript. I added keyboard controls for search so shoppers could move through suggestions with the arrow keys, choose one with Enter, or close the list with Escape.</p>
+          <figure class="mobile-group">
+            <div class="mobile-screens">
+              <a class="inspect" data-view href="assets/images/product-mobile.webp" aria-label="Enlarge image. Mobile product prototype showing the selected laptop, a short use summary, and confirmation after adding it to the cart."><img src="assets/images/product-mobile.webp" alt="Mobile product prototype showing the selected laptop, a short use summary, and confirmation after adding it to the cart." width="387" height="1218" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+              <a class="inspect" data-view href="assets/images/dark-mobile.webp" aria-label="Enlarge image. Dark mobile results prototype with selected filters and product comparisons."><img src="assets/images/dark-mobile.webp" alt="Dark mobile results prototype with selected filters and product comparisons." width="496" height="1171" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+              <a class="inspect" data-view href="assets/images/support-mobile.webp" aria-label="Enlarge image. Mobile support form prototype with labeled fields and submission status."><img src="assets/images/support-mobile.webp" alt="Mobile support form prototype with labeled fields and submission status." width="373" height="913" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+            </div>
+            <figcaption>Mobile Figma screens for the cart update, dark mode search results, and support form. We used these states to decide what feedback the code needed to provide.</figcaption>
+          </figure>
+          <p>In early tests, people couldn’t always tell if fixing an email address had worked or a support request had gone through. I added feedback as they typed and a confirmation after submission. Classmates then called out the live messages as helpful and asked for clearer name requirements.</p>
+          <p>We set a rule for AI assistance during development. We could ask for help understanding code or debugging it, but we had to be able to explain the fix and check it against our design.</p>
+        </section>
+
+        <section id="outcome">
+          <p class="eyebrow">Final design</p>
+          <h2>From the homepage to four laptops.</h2>
+          <p>Classmates found the navigation text too small and wanted filters that actually changed the results. We enlarged the labels and gave them more space. We also doubled the catalog from six products to twelve and connected the filters to the listings. Choosing <strong>Laptops</strong> on the homepage now opens four matching products, with brand and price filters ready to use.</p>
+          <div class="switcher outcome" data-switch>
+            <div class="switch-controls" role="group" aria-label="Compare the original and redesigned search results" hidden>
+              <button type="button" aria-controls="original" aria-pressed="false">Before</button>
+              <button type="button" aria-controls="redesign" aria-pressed="true">After</button>
+            </div>
+            <figure id="original">
+              <a class="inspect" data-view href="assets/images/original-search.webp" aria-label="Enlarge image. Annotated original gaming laptop results showing dense technical item names and a crowded navigation bar."><img src="assets/images/original-search.webp" alt="Annotated original gaming laptop results showing dense technical item names and a crowded navigation bar." width="2048" height="1152" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+              <figcaption>Before. Our critique marked the hardware abbreviations and dense model names shoppers had to decode.</figcaption>
+            </figure>
+            <figure id="redesign">
+              <a class="inspect" data-view href="assets/images/results.webp" aria-label="Enlarge image. The deployed redesign with four matching laptops, a visible category filter, shorter summaries and a blue Sponsored badge."><img src="assets/images/results.webp" alt="The deployed redesign with four matching laptops, a visible category filter, shorter summaries and a blue Sponsored badge." width="2048" height="1179" loading="lazy" decoding="async"><span class="expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" width="18" height="18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="10" cy="10" r="6.6"/><path d="m15 15 6 6M7.2 10h5.6M10 7.2v5.6"/></svg></span></a>
+              <figcaption>After. The selected category, short specs, price, and Sponsored badge are visible without opening a product.</figcaption>
+            </figure>
+          </div>
+          <p>Peer reviewers said the filters helped them narrow their options and the layout felt less crowded. I still want to know whether people notice the final badges without a prompt. In the next test, I’d let someone choose a laptop first, then ask which listings they thought were paid.</p>
+          <div class="actions">
+            <a class="button" href="https://schincho-sudo.github.io/uncc-project-assignment-10/" target="_blank" rel="noopener">Explore the redesign<span class="sr"> (opens in a new tab)</span></a>
+            <a class="text-link" href="https://github.com/schincho-sudo/uncc-project-assignment-10" target="_blank" rel="noopener">View team code<span class="sr"> on GitHub (opens in a new tab)</span></a>
+          </div>
+          <p class="note">Independent student project at UNC Charlotte. Checkout is simulated.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-main">
+        <div>
+          <p class="kicker">Get in touch</p>
+          <h2>Let’s talk<span class="accent">.</span></h2>
+        </div>
+        <div class="email-line">
+          <a href="mailto:lcrump11@uncc.edu">lcrump11@uncc.edu</a>
+          <button class="copy" aria-label="Copy email address" title="Copy email address" hidden>
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect width="13" height="14" x="8" y="8" rx="2.5"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg>
+          </button>
+          <span class="copy-status" role="status"></span>
+        </div>
+      </div>
+      <div class="colophon">
+        <span>© 2026 Lavashia Crump</span>
+        <a href="about.html">About me</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+  <dialog class="viewer" aria-label="Image viewer">
+    <div class="viewer-controls">
+      <button class="zoom-control" type="button" aria-pressed="false">Zoom in</button>
+      <button class="viewer-close" type="button" autofocus>Close <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="m4 4 12 12M4 16 16 4"/></svg></button>
+    </div>
+    <div class="view-area" tabindex="0" aria-label="Enlarged image"></div>
+    <p class="viewer-text" aria-live="polite"></p>
+  </dialog>
+</body>
+</html>
